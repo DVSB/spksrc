@@ -1,4 +1,4 @@
-homeassistant==2023.7.3
+homeassistant==2025.10.2
 home_assistant_frontend==20230705.1
 home_assistant_intents==2023.6.28
 hass_nabucasa==0.69.0
@@ -41,7 +41,7 @@ pyasn1==0.4.8
 pycognito==2022.12.0
 pycparser==2.21
 PyJWT==2.7.0
-pyOpenSSL==23.2.0
+pyOpenSSL==26.0.0
 pyRFC3339==1.1
 PyRIC==0.1.6.3
 pyroute2==0.7.5
@@ -62,7 +62,7 @@ sniffio==1.3.0
 snitun==0.35.0
 text_unidecode==1.3
 typing_extensions==4.7.1
-urllib3==1.26.16
+urllib3==2.6.3
 usb_devices==0.4.1
 voluptuous==0.13.1
 voluptuous_serialize==2.6.0
