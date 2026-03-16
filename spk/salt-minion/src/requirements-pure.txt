@@ -1,6 +1,6 @@
 # https://github.com/saltstack/salt/blob/master/requirements/static/pkg/py3.11/linux.txt
 
-salt==3006.1
+salt==3006.17
 
 annotated-types==0.5.0
 autocommand==2.2.2
@@ -14,7 +14,7 @@ contextvars==2.4
 #cryptography           ==> cross
 distlib==0.3.6
 distro==1.8.0
-filelock==3.12.2
+filelock==3.20.3
 idna==3.4
 #immutables             ==> crossenv
 importlib-metadata==6.8.0
@@ -38,7 +38,7 @@ pycparser==2.21
 #pycryptodomex          ==> crossenv
 pydantic==2.0.3
 #pydantic_core          ==> crossenv
-pyOpenSSL==23.2.0
+pyOpenSSL==26.0.0
 python-dateutil==2.8.2
 python-gnupg==0.5.1
 pytz==2023.3
@@ -51,8 +51,8 @@ rpm-vercmp==0.1.2
 tempora==5.5.0
 #timelib                ==> crossenv
 typing_extensions==4.7.1
-urllib3==2.0.4
-virtualenv==20.23.1
+urllib3==2.6.3
+virtualenv==20.36.1
 zc.lockfile==3.0.post1
 zipp==3.16.2
 
