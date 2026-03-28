@@ -1,4 +1,4 @@
-homeassistant==2023.7.3
+homeassistant==2026.1.0
 home_assistant_frontend==20230705.1
 home_assistant_intents==2023.6.28
 hass_nabucasa==0.69.0
@@ -22,7 +22,7 @@ btsocket==0.2.0
 charset_normalizer==3.2.0
 defusedxml==0.7.1
 dnspython==2.4.1
-ecdsa==0.18.0
+ecdsa==0.19.2
 envs==1.4
 fnvhash==0.1.0
 gTTS==2.2.4
@@ -52,7 +52,7 @@ python_jose==3.3.0
 python_slugify==4.0.1
 pytz==2023.3
 pyudev==0.23.2
-requests==2.31.0
+requests==2.33.0
 requests_toolbelt==1.0.0
 rsa==4.9
 s3transfer==0.5.2
