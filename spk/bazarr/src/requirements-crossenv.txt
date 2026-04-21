@@ -1,6 +1,6 @@
 # [lxml]
 # Depends: libxml2, libxslt
-lxml==4.9.3
+lxml==6.1.0
 
 Pillow==9.5.0
 
