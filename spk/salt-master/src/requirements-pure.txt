@@ -38,13 +38,13 @@ pycparser==2.21
 #pycryptodomex          ==> crossenv
 pydantic==2.0.3
 #pydantic_core          ==> crossenv
-pyOpenSSL==23.2.0
+pyOpenSSL==26.0.0
 python-dateutil==2.8.2
 python-gnupg==0.5.1
 pytz==2023.3
 #PyYAML                 ==> crossenv
 #pyzmq                  ==> crossenv
-requests==2.31.0
+requests==2.33.0
 rpm-vercmp==0.1.2
 #setproctitle           ==> crossenv
 #six                    ==> python311

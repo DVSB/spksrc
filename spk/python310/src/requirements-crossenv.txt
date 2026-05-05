@@ -15,7 +15,7 @@ bcrypt==4.1.1
 # https://docs.rs/openssl/latest/openssl/#automatic
 #  ENV += OPENSSL_LIB_DIR=$(STAGING_INSTALL_PREFIX)/lib/
 #  ENV += OPENSSL_INCLUDE_DIR=$(STAGING_INSTALL_PREFIX)/include/
-cryptography==41.0.3
+cryptography==46.0.7
 
 # Requirement for cryptography
 cffi==1.15.1
@@ -42,7 +42,7 @@ gevent==23.7.0
 
 # [lxml]
 # Depends: libxml2, libxslt
-lxml==4.9.3
+lxml==6.1.0
 
 # [mysqlclient]
 # Depends: mysql-connector-c, mariadb-connector-c
@@ -54,7 +54,7 @@ mysqlclient==2.2.0
 # [Pillow]
 # Require --global-options arguments
 #  WHEELS_BUILD_ARGS = [Pillow] build_ext --disable-platform-guessing
-Pillow==9.5.0
+Pillow==12.2.0
 
 # [pycares]
 # Depends: c-ares
@@ -85,7 +85,7 @@ git+https://github.com/totaam/rencode.git@f6254ab26161f90b9c5e97915b9193fee805fc
 
 # [ujson]
 #   - Require setuptools-scm in cross/python3* crossenv
-ujson==5.8.0
+ujson==5.12.0
 
 # [webrtcvad]
 # webrtcvad==2.0.10           # requires unreleased version at specific commit for qoriq arch

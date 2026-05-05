@@ -28,7 +28,7 @@ pyproject-api==1.5.3
 #pyxattr                     ==> crossenv
 #PyYAML                      ==> crossenv
 #rdiff-backup                ==> crossenv
-requests==2.31.0
+requests==2.33.0
 rqdb==1.0.11
 setuptools-scm==7.1.0
 #six                         ==> py311
