@@ -44,7 +44,7 @@ Pygments==2.15.1
 pylru==1.2.1
 pyserial==3.5
 pytz==2023.3
-requests==2.31.0
+requests==2.33.0
 rich==13.4.2
 sarge==0.1.7.post1
 semantic_version==2.10.0

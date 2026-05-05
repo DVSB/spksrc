@@ -60,7 +60,7 @@ pexpect==4.8.0
 pkginfo==1.9.6
 platformdirs==3.9.1
 plumbum==1.8.0
-poetry==1.5.1
+poetry==2.3.4
 poetry-core==1.6.1
 poetry-plugin-export==1.4.0
 portend==3.1.0
@@ -80,7 +80,7 @@ pytz==2022.6
 pytz-deprecation-shim==0.1.0.post0
 #PyYAML                      ==> crossenv
 rebulk==3.1.0
-requests==2.31.0
+requests==2.33.0
 requests-toolbelt==1.0.0
 rich==12.6.0
 rpyc==5.3.1

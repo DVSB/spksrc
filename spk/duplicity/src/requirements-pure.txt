@@ -28,7 +28,7 @@ dill==0.3.7
 docutils==0.18.1
 dropbox==11.36.2
 #duplicity                     ==> crossenv
-ecdsa==0.18.0
+ecdsa==0.19.2
 fasteners==0.18
 #filelock                      ==> py311
 future==0.18.3
@@ -97,7 +97,7 @@ prettytable==0.7.2
 #psutil                           ==> crossenv
 ptyprocess==0.7.0
 py==1.11.0
-pyasn1==0.5.0
+pyasn1==0.6.3
 pyasn1-modules==0.3.0
 pycodestyle==2.10.0
 pycparser==2.21
@@ -106,12 +106,12 @@ Pygments==2.15.1
 PyJWT==2.8.0
 pylint==2.17.4
 #PyNaCl                           ==> crossenv
-pyOpenSSL==23.2.0
+pyOpenSSL==26.0.0
 pyparsing==3.1.0
 pyproject-api==1.5.3
 pyrax==1.10.0
 pystache==0.6.0
-pytest==7.4.0
+pytest==9.0.3
 pytest-cov==4.1.0
 pytest-runner==6.0.0
 python-dateutil==2.8.2
@@ -124,7 +124,7 @@ pytz==2023.3
 rackspace-novaclient==2.1
 rax-default-network-flags-python-novaclient-ext==0.4.0
 rax-scheduled-images-python-novaclient-ext==0.3.1
-requests==2.31.0
+requests==2.33.0
 requests-oauthlib==1.3.1
 requests-toolbelt==1.0.0
 rfc3986==2.0.0
