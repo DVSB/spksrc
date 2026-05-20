@@ -15,7 +15,7 @@ contextvars==2.4
 distlib==0.3.6
 distro==1.8.0
 filelock==3.12.2
-idna==3.4
+idna==3.15
 #immutables             ==> crossenv
 importlib-metadata==6.8.0
 inflect==7.0.0
@@ -44,14 +44,14 @@ python-gnupg==0.5.1
 pytz==2023.3
 #PyYAML                 ==> crossenv
 #pyzmq                  ==> crossenv
-requests==2.31.0
+requests==2.33.0
 rpm-vercmp==0.1.2
 #setproctitle           ==> crossenv
 #six                    ==> python311
 tempora==5.5.0
 #timelib                ==> crossenv
 typing_extensions==4.7.1
-urllib3==2.0.4
+urllib3==2.7.0
 virtualenv==20.23.1
 zc.lockfile==3.0.post1
 zipp==3.16.2
